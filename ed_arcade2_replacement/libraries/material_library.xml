@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<diff>
+    <replace sel="/materiallibrary/collection[@name='ads']/material[@name='arcade2_title']/properties/property[@name='diffuse_map']">
+        <property type="BitMap" name="diffuse_map" value="extensions\ed_arcade2_replacement\assets\fx\textures\ads\arcade2_title_diff"></property>
+    </replace>
+    <replace sel="/materiallibrary/collection[@name='ads']/material[@name='arcade2_fg']/properties/property[@name='diffuse_map']">
+        <property type="BitMap" name="diffuse_map" value="extensions\ed_arcade2_replacement\assets\fx\textures\ads\arcade2_fg_diff"></property>
+    </replace>
+    <replace sel="/materiallibrary/collection[@name='ads']/material[@name='arcade2_player']/properties/property[@name='diffuse_map']">
+        <property type="BitMap" name="diffuse_map" value="extensions\ed_arcade2_replacement\assets\fx\textures\ads\arcade2_player_diff"></property>
+    </replace>
+</diff>
